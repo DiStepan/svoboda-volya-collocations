@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+type: software
+title: "Лексическое окружение «свободы» и «воли» в русской печати 1860–1917 гг."
+abstract: "Collocational analysis of 'svoboda' and 'volya' in Russian print, 1860–1917. Course project, HSE University, 2026."
+authors:
+  - family-names: "Фамилия"
+    given-names: "Имя"
+    affiliation: "НИУ ВШЭ"
+year: 2026
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/USERNAME/REPO"
+keywords:
+  - digital humanities
+  - collocations
+  - russian
+  - freedom
+  - will
+  - ngram
